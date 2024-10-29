@@ -2,9 +2,9 @@ How did the socioeconomic backgrounds of African activists and support from inte
 
 
 # Socio-economic Background of African Activists
-Education and Training
-Social Class and Family Origins
-Colonisation Experiences
+## Education and Training
+## Social Class and Family Origins
+## Colonisation Experiences
 
 # Supporting International Networks
 ## International organisations involved
